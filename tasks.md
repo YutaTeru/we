@@ -1,0 +1,25 @@
+# MVP Tasks Progress (extract)
+
+- [x] P0-01: Node/TS init
+- [x] P0-02: Lint/Format
+- [x] P1-01..03: Supabase project/CLI/env (envs scaffolded)
+- [x] P1-04: Initial migration file
+- [x] P1-06: Storage buckets (documented – create via dashboard)
+- [x] P1-07: Seed (demo SQL provided, incl. exercises)
+- [x] P2-01: Next.js init (manual scaffold)
+- [x] P2-02: supabase client (browser/server)
+- [x] P2-03: auth helper
+- [x] P2-04: base layout + UI atoms (lightweight)
+- [x] P3-01: Sign-in UI (magic link)
+- [x] P3-02: Protected routes (group layout + middleware refresh)
+- [x] P4-01/02: Library page
+- [x] P5-01: Signed URL API route (stub)
+- [x] P5-02: canAccessMedia strict check (course public or owner/enrolled)
+- [x] P6-01..04: Lesson page + audio + progress save
+- [x] P6-05: Subtitles wiring via transcripts table
+- [x] P7-01/02: FileViewer wired from DB lesson items (files)
+- [x] P8-01..05: Exercises seed + Choice/Cloze UI + submissions
+- [x] P10-01: RLS read policies for lessons/media/exercises/transcripts (public/enrolled/owner)
+- [x] CI scaffold (GitHub Actions)
+- [ ] E2E tests enabled
+- [ ] Private storage end-to-end demo data
